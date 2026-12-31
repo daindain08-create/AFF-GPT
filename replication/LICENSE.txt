@@ -1,0 +1,17 @@
+AFF_GPT — Technical Report R3 / distribution license notices
+Copyright © 2026 dinastand.
+Reserved DOI: 10.5281/zenodo.25013919 (registration upon publication).
+
+For the authorized public release:
+- Technical_Report_R3_EN.pdf, Technical_Report_R3_EN.md, README.md,
+  Audit_Result.txt, PACKAGE_SHA256SUMS.txt and the files in evidence/:
+  Creative Commons Attribution 4.0 International (CC BY 4.0), to the
+  extent the author holds the relevant rights.
+  License: https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+- Offline_Audit.py: MIT License. See LICENSE-MIT.txt for the full notice.
+
+These permissions do not extend to third-party material or private
+original artifacts withheld from this distribution. Cited works retain
+their respective rights. Neither license implies endorsement or a
+security, performance or historical-authenticity guarantee.

@@ -1,0 +1,7 @@
+TRIAL=T04-S
+SCHEMA=synthetic-id-count-v1
+FIELDS=id,color
+A01,BLUE
+B02,GREEN
+A01,BLUE
+C03,BLUE
